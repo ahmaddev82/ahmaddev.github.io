@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmad Dev — Game & App Developer</title>
+  <meta name="description" content="Ahmad - Android & Flutter Developer | Game & App Development Expert" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    * { box-sizing: border-box; scroll-behavior: smooth; }
+
+    :root {
+      --bg-dark: #0a0f1b;
+      --bg-light: #f4f4f4;
+      --text-dark: #fff;
+      --text-light: #111;
+      --accent: #007bff;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg-dark);
+      color: var(--text-dark);
+      transition: background 0.4s, color 0.4s;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 10%;
+      background: #11182b;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 { color: var(--accent); font-size: 24px; }
+
+    nav a {
+      color: var(--text-dark);
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: var(--accent); }
+
+    section {
+      padding: 60px 10%;
+      max-width: 1100px;
+      margin: auto;
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero { text-align: center; padding-top: 80px; }
+    .hero h2 { color: var(--accent); font-size: 40px; }
+    .hero p { color: #ccc; }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: white;
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-top: 15px;
+      transition: background 0.3s;
+    }
+    .btn:hover { background: #005ec9; }
+
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1a2236;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .card:hover { transform: translateY(-5px); }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border-radius: 6px;
+      border: none;
+      outline: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #11182b;
+      color: #aaa;
+      font-size: 14px;
+    }
+
+    .socials a {
+      color: var(--accent);
+      margin: 0 8px;
+      font-size: 20px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .socials a:hover { color: white; }
+
+    .toggle-mode {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 10px 12px;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ahmad Dev</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Game & App Developer</h2>
+    <p>Android • Flutter • Unity • Firebase</p>
+    <a href="#contact" class="btn">Hire Me</a>
+    <a href="AhmadCV.pdf" download class="btn">Download CV</a>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hey there! I’m Ahmad, a creative Game and App Developer who loves building mobile experiences that feel alive. With deep experience in Flutter and Android, I focus on blending great design, smooth performance, and fun interaction to create apps and games users truly enjoy.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <div class="card">Flutter</div>
+      <div class="card">Android Studio</div>
+      <div class="card">Unity 2D</div>
+      <div class="card">Firebase</div>
+      <div class="card">API Integration</div>
+      <div class="card">UI/UX Design</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Space Runner</h3>
+        <p>2D mobile game built with Unity & Flutter backend.</p>
+        <a href="#" class="btn">View Project</a>
+      </div>
+      <div class="card">
+        <h3>TaskMate App</h3>
+        <p>Productivity app with Firebase auth & realtime sync.</p>
+        <a href="#" class="btn">View Project</a>
+      </div>
+      <div class="card">
+        <h3>Puzzle Master</h3>
+        <p>Casual puzzle game with leaderboard & animations.</p>
+        <a href="#" class="btn">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="sendMessage(event)">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" rows="4" placeholder="Your Message..." required></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+
+    <div class="socials" style="text-align:center; margin-top:20px;">
+      <a href="https://github.com/ahmad" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://linkedin.com/in/ahmad" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://twitter.com/ahmad" target="_blank"><i class="fab fa-twitter"></i></a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Ahmad Dev — Game & App Developer</p>
+  </footer>
+
+  <button class="toggle-mode" onclick="toggleMode()">🌓</button>
+
+  <script>
+    const root = document.documentElement;
+    let dark = true;
+
+    function toggleMode() {
+      if (dark) {
+        root.style.setProperty('--bg-dark', '#f4f4f4');
+        root.style.setProperty('--text-dark', '#111');
+        dark = false;
+      } else {
+        root.style.setProperty('--bg-dark', '#0a0f1b');
+        root.style.setProperty('--text-dark', '#fff');
+        dark = true;
+      }
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function sendMessage(e) {
+      e.preventDefault();
+      alert("Thank you! Your message has been sent successfully 💬");
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
